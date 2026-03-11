@@ -1,0 +1,1 @@
+Welcome to the Gestion_predictiva_de_residuos_biomedicos wiki!
